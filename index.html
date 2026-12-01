@@ -53,12 +53,12 @@
     <p id="slow" hidden>Lambat? <a id="direct" target="_top">Buka terus di sini</a></p>
   </div>
   <script>
-    var APP_URL = "https://script.google.com/macros/s/AKfycbyfu3ZOl5A0A_mZy2qqXIiIcCaifFmUalLKMjOfUrgkPBAHlhQEyQwst932x5Shn4qS/exec";
+    var APP_URL = "https://script.google.com/a/macros/kmb-digital-unit.net/s/AKfycbyfu3ZOl5A0A_mZy2qqXIiIcCaifFmUalLKMjOfUrgkPBAHlhQEyQwst932x5Shn4qS/exec";
     var f = document.getElementById('app'), L = document.getElementById('load');
     document.getElementById('direct').href = APP_URL;
     f.onload = function(){ L.className = 'hide'; };
     f.src = APP_URL;
-    setTimeout(function(){ document.getElementById('slow').hidden = false; }, 8000);
+    setTimeout(function(){ document.getElementById('slow').hidden = false; }, 5000);
   </script>
 </body>
 </html>
